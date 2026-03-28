@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+
+    /* Navy #0B2A45 → oklch(0.22 0.055 250) */
+    --navy: 0.22 0.055 250;
+    /* Gold #C2A067 → oklch(0.70 0.085 72) */
+    --gold: 0.7 0.085 72;
+    /* Off-white #F4F1EA → oklch(0.96 0.012 85) */
+    --offwhite: 0.96 0.012 85;
+
+    --background: 0.96 0.012 85;
+    --foreground: 0.15 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0 0;
+    --primary: 0.22 0.055 250;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.7 0.085 72;
+    --secondary-foreground: 0.22 0.055 250;
+    --muted: 0.92 0.008 85;
+    --muted-foreground: 0.46 0 0;
+    --accent: 0.7 0.085 72;
+    --accent-foreground: 0.22 0.055 250;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.85 0.01 85;
+    --input: 0.88 0.01 85;
+    --ring: 0.7 0.085 72;
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.22 0.055 250;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.7 0.085 72;
+    --sidebar-primary-foreground: 0.22 0.055 250;
+    --sidebar-accent: 0.28 0.055 250;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.32 0.055 250;
+    --sidebar-ring: 0.7 0.085 72;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: oklch(var(--gold));
+  }
+  .bg-navy {
+    background-color: oklch(var(--navy));
+  }
+  .bg-offwhite {
+    background-color: oklch(var(--offwhite));
+  }
+  .border-gold {
+    border-color: oklch(var(--gold));
+  }
+  .divide-gold > * + * {
+    border-color: oklch(var(--gold));
+  }
+}
